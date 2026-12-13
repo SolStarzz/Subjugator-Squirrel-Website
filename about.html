@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About the Game | Subjugator Squirrel</title>
+  <meta name="description" content="The concept, story, mechanics, art and development process behind Subjugator Squirrel.">
+  <link rel="icon" type="image/png" href="images/characters/squirrel_front.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="index.html"><img class="pixel" src="images/characters/squirrel_front.png" alt="">Subjugator Squirrel</a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html" aria-current="page">About</a></li>
+      <li><a href="showcase.html">Showcase</a></li>
+      <li><a href="team.html">Team</a></li>
+      <li class="nav-cta"><a href="downloads/SubjugatorSquirrel-Windows.zip" download>Download</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="main">
+  <section class="page-hero">
+    <div class="wrap">
+      <img class="pixel" src="images/environment/biridhouse_locked.png" alt="">
+      <h1>About the Game</h1>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap split">
+      <div>
+        <h2>Concept</h2>
+        <p>Subjugator Squirrel is a single-player, top-down stealth game about a squirrel who decides humans don't deserve to run the planet, and sets out to take it from them, one level at a time.</p>
+        <p>Grandma keeps her birdseed locked in her birdhouse, her cookies on the patio and her pumpkin seeds in the garden. Squirrels can't carry keys or open doors, but a Grandma can. Your main trick is to possess a Grandma and have her do what you need before you’re noticed.</p>
+        <p>It all starts in Grandma's Backyard, the first level. The level has a checklist of tasks to finish, optional tasks for players who want more, and a results screen that tracks your time, loot, golden acorns and how many times you got caught.</p>
+      </div>
+      <div class="panel mint">
+        <h3 class="title-icon"><img class="pixel" src="images/characters/grandma_front.png" alt="" width="48" height="48">The story</h3>
+        <p>After a humiliating encounter with a Grandma and a locked bird feeder in her backyard, the squirrel decides the humans have gone too far and don't deserve control of Earth.</p>
+        <p><em>"Grandma hoards her birdseed, cookies and seeds in the neighborhood, and her friends from the Neighborhood Watch guard every part of the yard. Time to subjugate the backyard."</em></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt">
+    <div class="wrap">
+      <h2>Level: Grandma's Backyard</h2>
+      <article class="card mt">
+        <h3>The Backyard Heist</h3>
+        <p>Grandma's birdseed is locked in the birdhouse, and the Neighborhood Watch is guarding everything else. Pull off every task and haul the loot back to your stump:</p>
+        <ol>
+          <li>Gnaw through Grandma's old bench.</li>
+          <li>Tip the watering can to lure Grandma Mae off the porch, possess a Grandma and grab the birdhouse key.</li>
+          <li>Walk your possessed Grandma to the birdhouse to unlock it, then release her and run the birdseed back to your stump.</li>
+          <li>Patio: stash Grandma's cookies.</li>
+          <li>Veggie garden: dig up the patches to find the shed key and Grandma Gertrude's pumpkin seeds.</li>
+          <li>Shed yard: open the shed as a Grandma and drag home the sunflower seed sack.</li>
+        </ol>
+      </article>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="panel">
+        <h2>Influences</h2>
+        <ul>
+          <li>Ratatouille (film): a rodent secretly steering a human. Possession takes that idea and makes it our own: the squirrel hops onto a Grandma's head and walks her wherever it needs her.</li>
+          <li>Hitman (games): stealth sandbox levels with more than one route to each objective. You can lure, hide, sneak past or possess your way to the goal.</li>
+          <li>Lego Batman 2 (games): puzzles that get harder as you go. Each level hands the squirrel a bigger target than the last.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt">
+    <div class="wrap">
+      <h2>Gameplay Mechanics</h2>
+      <div class="grid two mt">
+        <div class="card mech"><img class="pixel" src="images/characters/grandma_front.png" alt=""><div><h3>Possession</h3><p>Stand close to a Grandma and press E. The squirrel rides on her head while you steer her. A possessed Grandma can pick up keys, unlock the birdhouse and open the shed. Press E again to hop off.</p></div></div>
+        <div class="card mech"><img class="pixel" src="images/props/alert_exclaim.png" alt=""><div><h3>Sightlines &amp; suspicion</h3><p>Each Grandma has a vision cone that walls and objects can block. While you're in view, her suspicion meter fills. If it fills all the way, you're caught. Step out of sight and it slowly drains.</p></div></div>
+        <div class="card mech"><img class="pixel" src="images/environment/pink_bush.png" alt=""><div><h3>Hiding</h3><p>Bushes hide the squirrel completely.</p></div></div>
+        <div class="card mech"><img class="pixel" src="images/environment/watering_can.png" alt=""><div><h3>Noise &amp; distractions</h3><p>Tipping the watering can or gnawing the bench makes noise, and nearby Grandmas come to check it out.</p></div></div>
+        <div class="card mech"><img class="pixel" src="images/characters/grandma_left.png" alt=""><div><h3>Guard AI</h3><p>Grandmas follow patrol routes and look around while they walk. They also chase when you are running with their stuff.</p></div></div>
+        <div class="card mech"><img class="pixel" src="images/props/sunflower_sack.png" alt=""><div><h3>Carrying loot</h3><p>Grab treasure and run it back to your stump. Heavy loot like the sunflower sack slows you down. Press E to drop it if you need to run.</p></div></div>
+        <div class="card mech"><img class="pixel" src="images/props/golden_acorn.png" alt=""><div><h3>Golden acorns</h3><p>Golden acorns are hidden all over the yard for completionists. Your totals show up on the results screen.</p></div></div>
+        <div class="card mech"><img class="pixel" src="images/environment/tree_stump.png" alt=""><div><h3>Checkpoints</h3><p>Getting caught sends you back to your most recent checkpoint, and every finished task stays finished. Press R to try again right away.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <h2>Development Timeline</h2>
+      <ol class="timeline mt">
+        <li><time datetime="2026-10-26">Oct 26</time><div><h3>The Beginning</h3><p>Created the repository and a Unity project.</p></div></li>
+        <li><time datetime="2026-11-04">Nov 4</time><div><h3>First Prototype</h3><p>Got the core loop working with placeholder triangles: player movement, possession, and a sightline that fills a suspicion meter. We also added the first main menu with Play, How To and Leave buttons.</p></div></li>
+        <li><time datetime="2026-11-11">Nov 11</time><div><h3>Sprites added</h3><p>Four-direction pixel sprites for the Squirrel and Grandma replaced the placeholders.</p></div></li>
+        <li><time datetime="2026-11-18">Nov 18</time><div><h3>Grandma's Backyard</h3><p>Began the backyard level design: house, trees, bushes, bench, garden and birdhouse. Grandmas began to patrol areas, and their sprites turned to face the way they walk.</p></div></li>
+        <li><time datetime="2026-12-02">Dec 2</time><div><h3>Level continued</h3><p>Added the birdhouse key, locked birdhouse, birdseed loot, bush hiding, distraction props, guard AI states, the escape zone and the first HUD.</p></div></li>
+        <li><time datetime="2026-12-11">Dec 11</time><div><h3>Level Expansion and Effects</h3><p>Expanded the level with the Neighborhood Watch, stealable treasures, bonus mischief, golden acorns, checkpoints, sound effects, visual effects, camera follow and the results screen.</p></div></li>
+        <li><time datetime="2026-12-13">Dec 13</time><div><h3>Final Build and Beta Test</h3><p>Testing, final tuning, and getting the release build ready.</p></div></li>
+      </ol>
+
+      <div class="panel mint next mt">
+        <div class="sprite-row">
+          <img class="pixel" src="images/characters/librarian_front.png" alt="Librarian">
+          <img class="pixel" src="images/characters/private_investigator_front.png" alt="Private investigator">
+          <img class="pixel" src="images/characters/security_front.png" alt="Security guard">
+        </div>
+        <h3>What's next: The Library</h3>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-brand"><img class="pixel" src="images/characters/squirrel_front.png" alt="">Subjugator Squirrel</div>
+    <nav aria-label="Footer"><a href="index.html">Home</a><a href="about.html">About</a><a href="showcase.html">Showcase</a><a href="team.html">Team</a></nav>
+    <a class="btn" href="downloads/SubjugatorSquirrel-Windows.zip" download><img class="pixel" src="images/props/golden_acorn.png" alt="">Download the game</a>
+  </div>
+</footer>
+<script src="js/site.js?v=4" defer></script>
+</body>
+</html>
